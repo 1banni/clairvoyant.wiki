@@ -4,17 +4,20 @@
     users: {
       1: {
         id: 1,
-        username: "royalTee",
+        username: "ajax",
+        email: "alex534@gmail.com",
         name: "Alex"
       },
       2: {
         id: 2,
-        username: "caro343",
+        username: "caro",
+        email: "caro343@gmail.com",
         name: "Caroline"
       },
       3: {
         id: 3,
-        username: "mcqueen",
+        username: "aiguy",
+        email: "sm11@aol.com",
         name: "Steve"
       }
     },
@@ -24,7 +27,7 @@
         body: "lorem ipsum 1 ...",
         authorId: 1,
         authorName: "Alex",
-        authorUsername: "royalTee", 
+        authorUsername: "ajax", 
         form: 'blurb',
         category1: 'science',
         category2: 'technology',
@@ -36,7 +39,7 @@
         body: "lorem ipsum 2 ...",
         authorId: 2,
         authorName: "caroline",
-        authorUsername: "caro343", 
+        authorUsername: "caro", 
         form: 'long-form',
         category1: 'world',
         category2: 'economics',
@@ -48,7 +51,7 @@
         body: "lorem ipsum 3 ...",
         authorId: 1,
         authorName: "Alex",
-        authorUsername: "royalTee", 
+        authorUsername: "ajax", 
         form: 'image',
         category1: 'art',
         category2: 'renaissance',
@@ -62,7 +65,7 @@
         body: "wow, great read!",
         authorId: 3,
         authorName: "steve",
-        authorUsername: "mcqueen", 
+        authorUsername: "aiguy", 
         articleId: 2,
         created_at: "2022-06-24"
       }
@@ -70,6 +73,8 @@
     likes: {
       1: {
         id: 1,
+        like: true,
+        dislike: false,
         userId: 1,
         articleId: 1
       }
